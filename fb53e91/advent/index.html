@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#140a24">
+  <title>Maureen&#39;s Advent Calendar</title>
+  <meta name="description" content="24 little doors on the road to your dream job in Germany and becoming a lovely nerdy person.">
+  <link rel="icon" type="image/svg+xml" href="/fb53e91/assets/favicon.svg">
+  <link rel="stylesheet" href="/fb53e91/assets/advent/advent.css">
+  <script type="module" src="/fb53e91/assets/advent/advent.js"></script>
+</head>
+<body>
+  <div class="advent-sky" aria-hidden="true"></div>
+  <p class="advent-ribbon">Preview build: every door is unlocked for review. Simulate a day with <code>?today=2026-12-07</code>.</p>
+  <main class="advent-main" id="advent" data-year="2026" data-timezone="Africa/Nairobi" data-storage-key="advent:maureen:2026" data-reveal-all="true">
+    <header class="advent-header">
+      <p class="advent-eyebrow">Advent 2026</p>
+      <h1>Maureen&#39;s Advent Calendar</h1>
+      <p class="advent-lead">24 little doors on the road to your dream job in Germany and becoming a lovely nerdy person.</p>
+      <p class="advent-status" id="advent-status">Doors open one by one from 1 December 2026.</p>
+    </header>
+    <noscript>
+      <p class="advent-noscript">The doors need JavaScript to open. Please enable it and reload the page.</p>
+    </noscript>
+    <h2 class="visually-hidden" id="advent-doors-title">The 24 doors</h2>
+    <ol class="advent-grid" id="advent-grid" aria-labelledby="advent-doors-title">
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="9" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">9</span>
+          <span class="door__icon" aria-hidden="true">📱</span>
+          <span class="door__label visually-hidden">Door 9, opens on 9 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item advent-grid__item--big">
+        <button type="button" class="door" data-day="1" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">1</span>
+          <span class="door__icon" aria-hidden="true">🎁</span>
+          <span class="door__label visually-hidden">Door 1, opens on 1 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="17" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">17</span>
+          <span class="door__icon" aria-hidden="true">⏰</span>
+          <span class="door__label visually-hidden">Door 17, opens on 17 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="4" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">4</span>
+          <span class="door__icon" aria-hidden="true">🌸</span>
+          <span class="door__label visually-hidden">Door 4, opens on 4 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="22" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">22</span>
+          <span class="door__icon" aria-hidden="true">🔐</span>
+          <span class="door__label visually-hidden">Door 22, opens on 22 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="12" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">12</span>
+          <span class="door__icon" aria-hidden="true">🏡</span>
+          <span class="door__label visually-hidden">Door 12, opens on 12 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="15" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">15</span>
+          <span class="door__icon" aria-hidden="true">🍞</span>
+          <span class="door__label visually-hidden">Door 15, opens on 15 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item advent-grid__item--wide">
+        <button type="button" class="door" data-day="20" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">20</span>
+          <span class="door__icon" aria-hidden="true">🕯️</span>
+          <span class="door__label visually-hidden">Door 20, opens on 20 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item advent-grid__item--big">
+        <button type="button" class="door" data-day="6" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">6</span>
+          <span class="door__icon" aria-hidden="true">🎅</span>
+          <span class="door__label visually-hidden">Door 6, opens on 6 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="3" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">3</span>
+          <span class="door__icon" aria-hidden="true">💜</span>
+          <span class="door__label visually-hidden">Door 3, opens on 3 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="19" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">19</span>
+          <span class="door__icon" aria-hidden="true">👅</span>
+          <span class="door__label visually-hidden">Door 19, opens on 19 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="11" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">11</span>
+          <span class="door__icon" aria-hidden="true">📄</span>
+          <span class="door__label visually-hidden">Door 11, opens on 11 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="7" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">7</span>
+          <span class="door__icon" aria-hidden="true">🧩</span>
+          <span class="door__label visually-hidden">Door 7, opens on 7 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item advent-grid__item--big">
+        <button type="button" class="door" data-day="24" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">24</span>
+          <span class="door__icon" aria-hidden="true">🎄</span>
+          <span class="door__label visually-hidden">Door 24, opens on 24 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="14" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">14</span>
+          <span class="door__icon" aria-hidden="true">🌐</span>
+          <span class="door__label visually-hidden">Door 14, opens on 14 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="2" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">2</span>
+          <span class="door__icon" aria-hidden="true">🎤</span>
+          <span class="door__label visually-hidden">Door 2, opens on 2 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="21" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">21</span>
+          <span class="door__icon" aria-hidden="true">🌗</span>
+          <span class="door__label visually-hidden">Door 21, opens on 21 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item advent-grid__item--tall">
+        <button type="button" class="door" data-day="8" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">8</span>
+          <span class="door__icon" aria-hidden="true">🎪</span>
+          <span class="door__label visually-hidden">Door 8, opens on 8 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item advent-grid__item--wide">
+        <button type="button" class="door" data-day="13" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">13</span>
+          <span class="door__icon" aria-hidden="true">🍪</span>
+          <span class="door__label visually-hidden">Door 13, opens on 13 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="5" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">5</span>
+          <span class="door__icon" aria-hidden="true">👢</span>
+          <span class="door__label visually-hidden">Door 5, opens on 5 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="18" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">18</span>
+          <span class="door__icon" aria-hidden="true">🎩</span>
+          <span class="door__label visually-hidden">Door 18, opens on 18 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="10" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">10</span>
+          <span class="door__icon" aria-hidden="true">🪄</span>
+          <span class="door__label visually-hidden">Door 10, opens on 10 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="23" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">23</span>
+          <span class="door__icon" aria-hidden="true">📝</span>
+          <span class="door__label visually-hidden">Door 23, opens on 23 December</span>
+        </button>
+      </li>
+      <li class="advent-grid__item">
+        <button type="button" class="door" data-day="16" aria-disabled="true">
+          <span class="door__number" aria-hidden="true">16</span>
+          <span class="door__icon" aria-hidden="true">🤝</span>
+          <span class="door__label visually-hidden">Door 16, opens on 16 December</span>
+        </button>
+      </li>
+    </ol>
+    <p class="advent-toast" id="advent-toast" role="status"></p>
+  </main>
+  <footer class="advent-footer">
+    <p>Made with <span aria-hidden="true">💜</span><span class="visually-hidden">love</span> by Steffen for Maureen · <a href="/fb53e91/">Curveball Ventures</a></p>
+  </footer>
+
+  <dialog class="door-dialog" id="door-dialog" aria-labelledby="door-dialog-title" closedby="any">
+    <form method="dialog" class="door-dialog__close-form">
+      <button type="submit" class="door-dialog__close" aria-label="Close the door">×</button>
+    </form>
+    <p class="door-dialog__kicker" id="door-dialog-kicker"></p>
+    <h2 class="door-dialog__title" id="door-dialog-title">Your door</h2>
+    <div class="door-dialog__body" id="door-dialog-body"></div>
+  </dialog>
+
+  <template id="door-1" data-title="Herzlich willkommen, Maureen!" data-title-lang="de" data-kicker="Door 1 · Advent in Germany">
+    <p class="door-dialog__icon" aria-hidden="true">🎁</p>
+    <p>Welcome to your Advent calendar! Behind each of the 24 doors waits something small for the road
+to Germany: a tradition you will meet there, a German word, a five-minute career boost — or simply
+a smile.</p>
+
+<p>A fun fact to begin with: the printed Advent calendar is a German invention. In the early 1900s
+the Munich printer Gerhard Lang produced one of the very first. The idea came from his childhood:
+his mother had sewn 24 little biscuits onto a piece of cardboard, one for every day until Christmas.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Come back tomorrow. A new door opens every night at midnight.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">der Adventskalender</p>
+      <p class="door-dialog__word-en">the Advent calendar</p>
+    </div>
+  </template>
+
+  <template id="door-2" data-title="Your 30-second pitch" data-title-lang="en" data-kicker="Door 2 · Traveling">
+    <p class="door-dialog__icon" aria-hidden="true">🎤</p>
+    <p>Every German job fair, networking event and video interview starts with the same request:
+<em lang="de">Erzählen Sie etwas über sich</em> — tell us about yourself. Have 30 seconds ready.</p>
+
+<p>Great stories are fueled by great adventures. The first big adventure was coming to Europe.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Have a look at the <a href="https://story-milan-374353716577.europe-west3.run.app/">Milan Travel Photobook</a> and rediscover the first day of that great adventure</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">sich vorstellen</p>
+      <p class="door-dialog__word-en">to introduce yourself</p>
+      <p class="door-dialog__word-example" lang="de">Darf ich mich kurz vorstellen?</p>
+    </div>
+  </template>
+
+  <template id="door-3" data-title="Dressed for the season" data-title-lang="en" data-kicker="Door 3 · Just for you">
+    <p class="door-dialog__icon" aria-hidden="true">💜</p>
+    <p>Purple and gold — the colors of your MN monogram — are also the colors of this season. In many
+churches Advent is marked with violet, and gold belongs to the light of Christmas. Your brand was
+ready for December before December arrived.</p>
+
+<p>Strong brands are consistent: the same colors, the same voice and the same promise on your
+website, your slides and your social profiles.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Put your profile picture, your banner and your website side by side. Do they tell the same story?</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">die Farbe</p>
+      <p class="door-dialog__word-en">the color</p>
+      <p class="door-dialog__word-example" lang="de">Lila und Gold sind meine Farben.</p>
+    </div>
+  </template>
+
+  <template id="door-4" data-title="Barbara&#39;s branches" data-title-lang="en" data-kicker="Door 4 · Advent in Germany">
+    <p class="door-dialog__icon" aria-hidden="true">🌸</p>
+    <p>Today is <em>Barbaratag</em>, Saint Barbara’s Day. Many Germans cut a few branches from a cherry tree,
+put them in a vase of water and wait. If they blossom by Christmas, the coming year will bring
+luck.</p>
+
+<p>It is a lovely way to think about goals: what you start in the darkest weeks of the German winter
+can bloom by the time the year turns.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Plant your own <em>Barbarazweig</em>: one small step toward Germany today — a job alert, a message, an application.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">der Barbarazweig</p>
+      <p class="door-dialog__word-en">a Saint Barbara&#39;s branch (plural die Barbarazweige)</p>
+    </div>
+  </template>
+
+  <template id="door-5" data-title="Boots out tonight!" data-title-lang="en" data-kicker="Door 5 · Advent in Germany">
+    <p class="door-dialog__icon" aria-hidden="true">👢</p>
+    <p>Tonight, all over Germany, children polish their boots and put them outside the front door.
+During the night Saint Nicholas comes by and fills them with nuts, tangerines and chocolate — at
+least for everyone who was good this year.</p>
+
+<p>You were very good this year.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Put a shoe outside your door tonight. You never know.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">der Stiefel</p>
+      <p class="door-dialog__word-en">the boot</p>
+      <p class="door-dialog__word-example" lang="de">Hast du deine Stiefel geputzt?</p>
+    </div>
+  </template>
+
+  <template id="door-6" data-title="Nikolaus meets the second candle" data-title-lang="en" data-kicker="Door 6 · Advent in Germany">
+    <p class="door-dialog__icon" aria-hidden="true">🎅</p>
+    <p>Happy <em>Nikolaustag</em>! This year Saint Nicholas’ Day falls on the second Sunday of Advent, so today
+the second candle on the <em>Adventskranz</em> is lit.</p>
+
+<p>The Advent wreath has a Hamburg origin story. In 1839 the pastor Johann Hinrich Wichern fixed
+candles to an old wagon wheel — small red ones for the weekdays, big white ones for the Sundays —
+so that the children in his care could count the days until Christmas. Today four candles are
+enough: one more is lit every Sunday.</p>
+    <ul class="door-dialog__links">
+      <li><a class="door-dialog__link" href="https://de.wikipedia.org/wiki/Adventskranz">Read about the Adventskranz (in German)</a></li>
+    </ul>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Light two candles tonight — and enjoy whatever Nikolaus left in your shoe.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">der Adventskranz</p>
+      <p class="door-dialog__word-en">the Advent wreath</p>
+      <p class="door-dialog__word-example" lang="de">Heute brennen zwei Kerzen.</p>
+    </div>
+  </template>
+
+  <template id="door-7" data-title="Think like a Solution Architect" data-title-lang="en" data-kicker="Door 7 · Career boost">
+    <p class="door-dialog__icon" aria-hidden="true">🧩</p>
+    <p>Solution Architects make the invisible visible. They often start with a <em>context diagram</em>: the
+system in the middle, the people and other systems around it, and arrows for everything that
+flows between them. The <a href="https://c4model.com/">C4 model</a> by Simon Brown calls this level 1.</p>
+
+<p>You already know complex systems from the inside. Think of an event: tickets, payments, sponsors,
+suppliers, venue, guests.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Draw one event you organized with Curveball Marketing &amp; Events as five boxes and arrows. Who sends what to whom? Congratulations — that is an architecture diagram.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">die Schnittstelle</p>
+      <p class="door-dialog__word-en">the interface — where two systems meet</p>
+    </div>
+  </template>
+
+  <template id="door-8" data-title="Meet me at the Weihnachtsmarkt" data-title-lang="en" data-kicker="Door 8 · Advent in Germany">
+    <p class="door-dialog__icon" aria-hidden="true">🎪</p>
+    <p>From late November almost every German town square turns into a Christmas market: wooden huts,
+fairy lights, roasted almonds, <em>Glühwein</em> (mulled wine) and <em>Kinderpunsch</em> for everyone who skips
+the alcohol. Dresden’s <em>Striezelmarkt</em> was first mentioned in 1434.</p>
+
+<p>A very German detail: your mug comes with a deposit, the <em>Pfand</em>. Bring the mug back and you get
+your money back — or keep it as a souvenir.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Start a list of the Christmas markets you want to visit in your first German winter.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">das Pfand</p>
+      <p class="door-dialog__word-en">the deposit</p>
+      <p class="door-dialog__word-example" lang="de">Ich hätte gern mein Pfand zurück.</p>
+    </div>
+  </template>
+
+  <template id="door-9" data-title="English? Not quite." data-title-lang="en" data-kicker="Door 9 · Deutsch to go">
+    <p class="door-dialog__icon" aria-hidden="true">📱</p>
+    <p>German is full of English words that English speakers have never heard of. A <em>Handy</em> is your
+mobile phone, a <em>Beamer</em> is a projector, an <em>Oldtimer</em> is a classic car, and <em>Public Viewing</em>
+means watching football together on a big screen — quite different from its English meaning.
+And working from home is simply <em>Homeoffice</em>.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Collect three more of these false friends for your next German class.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">das Handy</p>
+      <p class="door-dialog__word-en">the mobile phone</p>
+      <p class="door-dialog__word-example" lang="de">Mein Handy ist leer.</p>
+    </div>
+  </template>
+
+  <template id="door-10" data-title="A prompt formula for AI wizards" data-title-lang="en" data-kicker="Door 10 · Career boost">
+    <p class="door-dialog__icon" aria-hidden="true">🪄</p>
+    <p>A good prompt is a briefing — and briefing is a consultant’s home turf. Try <strong>Role, Context,
+Task, Format</strong>:</p>
+
+<blockquote>
+  <p>You are an experienced German teacher (role). My students are preparing for the B1 exam
+(context). Write a short dialogue at a Christmas market (task) as a table with a German and an
+English column (format).</p>
+</blockquote>
+
+<p>Add one or two examples of what you expect, and the answers get noticeably better.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Use the formula to create one exercise for your next MN German lesson.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">die künstliche Intelligenz (KI)</p>
+      <p class="door-dialog__word-en">artificial intelligence — in German it is KI, not AI</p>
+    </div>
+  </template>
+
+  <template id="door-11" data-title="The German CV, decoded" data-title-lang="en" data-kicker="Door 11 · Career boost">
+    <p class="door-dialog__icon" aria-hidden="true">📄</p>
+    <p>A German <em>Lebenslauf</em> is short and structured: a table, newest experience first, ideally no more
+than two pages. A professional photo is common, but not required.</p>
+
+<p>List every language with its European level from A1 to C2 — Germans call the framework <em>GER</em>.
+Recruiters may also ask for <em>Zeugnisse</em>, your certificates and references, so keep good scans
+ready.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Check the language section of your CV. Does every language have a level?</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">der Lebenslauf</p>
+      <p class="door-dialog__word-en">the CV, the résumé</p>
+    </div>
+  </template>
+
+  <template id="door-12" data-title="Halfway — and Heimat" data-title-lang="en" data-kicker="Door 12 · Just for you">
+    <p class="door-dialog__icon" aria-hidden="true">🏡</p>
+    <p>Twelve doors open, twelve to go. Time for a word that is famously hard to translate: <em>Heimat</em> —
+the place that made you who you are.</p>
+
+<p>You will carry yours to Germany: Kenya, your languages, your feel for people, your resilience.
+In interviews that is not a gap in your story. It is <em lang="de">interkulturelle Kompetenz</em>,
+and German employers look for it.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Write down three strengths Kenya gave you. Use one of them in your next application.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">die Heimat</p>
+      <p class="door-dialog__word-en">home, homeland — the place where you belong</p>
+    </div>
+  </template>
+
+  <template id="door-13" data-title="Third candle, first Plätzchen" data-title-lang="en" data-kicker="Door 13 · Advent in Germany">
+    <p class="door-dialog__icon" aria-hidden="true">🍪</p>
+    <p>Third Sunday of Advent — and the smell of baking in every German kitchen. <em>Plätzchen</em> are small
+Christmas cookies: <em>Vanillekipferl</em> (vanilla crescents), <em>Zimtsterne</em> (cinnamon stars) and butter
+cookies cut into stars and trees. Families bake them together and share them from tins all
+through December.</p>
+
+<p>The word for that warm, cozy feeling around the table? <em>Gemütlichkeit</em>.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Bake (or buy) one German cookie this week — and pronounce its name perfectly.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">die Gemütlichkeit</p>
+      <p class="door-dialog__word-en">coziness — a warm feeling of belonging</p>
+    </div>
+  </template>
+
+  <template id="door-14" data-title="This calendar lives on your website" data-title-lang="en" data-kicker="Door 14 · Just for you">
+    <p class="door-dialog__icon" aria-hidden="true">🌐</p>
+    <p>You are reading this on your own website, and every page here is just a text file on GitHub.
+A change is made in a <em>pull request</em>: edit the file, check the preview link that shows the
+result, and only then publish it.</p>
+
+<p>No agency, no magic. In the new year you will make these edits yourself.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Think of the first thing you would like to change on your website. Write it down.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">die Website</p>
+      <p class="door-dialog__word-en">the website — a single page is “die Webseite”, and even Germans mix them up</p>
+    </div>
+  </template>
+
+  <template id="door-15" data-title="Stollen and Lebkuchen" data-title-lang="en" data-kicker="Door 15 · Advent in Germany">
+    <p class="door-dialog__icon" aria-hidden="true">🍞</p>
+    <p>Two classics you will find in every German bakery in December. <em>Stollen</em> is a rich fruit bread
+under a thick coat of powdered sugar — the most famous comes from Dresden, and it gets better
+after a few weeks of rest. <em>Lebkuchen</em> are soft, spiced gingerbread cookies; the ones from
+Nuremberg are famous far beyond Germany.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Save one Stollen recipe for your first German Christmas.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">der Stollen</p>
+      <p class="door-dialog__word-en">the Christmas fruit bread</p>
+    </div>
+  </template>
+
+  <template id="door-16" data-title="From Sales Lab to Customer Success" data-title-lang="en" data-kicker="Door 16 · Career boost">
+    <p class="door-dialog__icon" aria-hidden="true">🤝</p>
+    <p>Customer Success Managers make sure customers actually get the value they paid for: onboarding,
+adoption, renewal, growth. Success is proactive; support is reactive.</p>
+
+<p>Now look at what you teach in MN Sales Lab — asking good questions, listening, handling
+objections, telling a value story. Those are exactly the muscles a Customer Success Manager uses
+every day.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Open one Customer Success job ad and highlight every skill you already teach.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">die Kundenbindung</p>
+      <p class="door-dialog__word-en">customer retention — the heart of Customer Success</p>
+    </div>
+  </template>
+
+  <template id="door-17" data-title="Du, Sie and Feierabend" data-title-lang="en" data-kicker="Door 17 · Deutsch to go">
+    <p class="door-dialog__icon" aria-hidden="true">⏰</p>
+    <p>Three things that make German offices feel German. <strong>Punctuality:</strong> five minutes early is on
+time. <strong>Sie or du:</strong> start formal and wait until someone offers you the <em>du</em> — although in many
+tech companies everybody says <em>du</em> from day one. <strong>Feierabend:</strong> when the working day ends, it
+really ends. Nobody expects an answer at 9 p.m.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Practice the question <em lang="de">Wollen wir uns duzen?</em></p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">der Feierabend</p>
+      <p class="door-dialog__word-en">the end of the working day — and the free evening that follows</p>
+      <p class="door-dialog__word-example" lang="de">Schönen Feierabend!</p>
+    </div>
+  </template>
+
+  <template id="door-18" data-title="The same procedure as every year" data-title-lang="en" data-kicker="Door 18 · Deutsch to go">
+    <p class="door-dialog__icon" aria-hidden="true">🎩</p>
+    <p>Germany’s favorite New Year’s Eve tradition is a British comedy sketch: <em>Dinner for One</em>,
+recorded for German television in 1963. Every 31 December millions of Germans watch the butler
+James serve four imaginary guests at Miss Sophie’s 90th birthday — and get a little more tipsy
+with every course. It is far better known in Germany than in Britain.</p>
+    <ul class="door-dialog__links">
+      <li><a class="door-dialog__link" href="https://en.wikipedia.org/wiki/Dinner_for_One">Dinner for One on Wikipedia</a></li>
+    </ul>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Watch it on New Year’s Eve. After that you are officially integrated.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">Silvester</p>
+      <p class="door-dialog__word-en">New Year&#39;s Eve</p>
+      <p class="door-dialog__word-example" lang="de">Was machst du an Silvester?</p>
+    </div>
+  </template>
+
+  <template id="door-19" data-title="A tongue twister for your students" data-title-lang="en" data-kicker="Door 19 · Deutsch to go">
+    <p class="door-dialog__icon" aria-hidden="true">👅</p>
+    <p>German loves sounds that tie your tongue in knots. Here is a classic for every German class:</p>
+
+<blockquote lang="de">
+  <p>Fischers Fritz fischt frische Fische, frische Fische fischt Fischers Fritz.</p>
+</blockquote>
+
+<p>Literally: Fisher’s Fritz fishes fresh fish. The second half just turns the sentence around —
+something German word order happily allows.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Say it three times, fast. Then record it for your students.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">der Zungenbrecher</p>
+      <p class="door-dialog__word-en">the tongue twister — literally a “tongue breaker”</p>
+    </div>
+  </template>
+
+  <template id="door-20" data-title="Four candles" data-title-lang="en" data-kicker="Door 20 · Advent in Germany">
+    <p class="door-dialog__icon" aria-hidden="true">🕯️</p>
+    <p>Fourth Sunday of Advent — all four candles are burning. German children know a little rhyme
+for it:</p>
+
+<blockquote lang="de">
+  <p>Advent, Advent, ein Lichtlein brennt. Erst eins, dann zwei, dann drei, dann vier, dann steht
+das Christkind vor der Tür.</p>
+</blockquote>
+
+<p>One light at a time — that is how big changes happen, too.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>List four things you achieved in 2026 — one for every candle.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">das Lichtlein</p>
+      <p class="door-dialog__word-en">a little light</p>
+    </div>
+  </template>
+
+  <template id="door-21" data-title="The shortest day" data-title-lang="en" data-kicker="Door 21 · Deutsch to go">
+    <p class="door-dialog__icon" aria-hidden="true">🌗</p>
+    <p>Around 21 December comes the winter solstice. In Berlin the sun shines for less than eight hours
+today; in Nairobi you get just over twelve, all year round.</p>
+
+<p>Germans fight the dark with candles, cozy evenings — and the <em>Spaziergang</em>, a walk in the fresh
+air, whatever the weather. It is practically a national sport.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Take a 20-minute walk today and describe it to yourself in German.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">der Spaziergang</p>
+      <p class="door-dialog__word-en">the walk</p>
+      <p class="door-dialog__word-example" lang="de">Lass uns einen Spaziergang machen!</p>
+    </div>
+  </template>
+
+  <template id="door-22" data-title="Datenschutz first" data-title-lang="en" data-kicker="Door 22 · Career boost">
+    <p class="door-dialog__icon" aria-hidden="true">🔐</p>
+    <p>Work with AI in Germany and you will hear one word in every meeting: <em>Datenschutz</em> — data
+protection. The <em>DSGVO</em> (the GDPR) protects personal data, and companies take it very seriously.</p>
+
+<p>Golden rule: never paste personal or client data into a public AI tool. Ask where the data is
+processed and whether there is a data processing agreement, the <em>AVV</em>. Asking this alone makes
+you sound senior.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Explain the DSGVO to an imaginary client in two sentences.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">der Datenschutz</p>
+      <p class="door-dialog__word-en">data protection</p>
+    </div>
+  </template>
+
+  <template id="door-23" data-title="Your Wunschzettel" data-title-lang="en" data-kicker="Door 23 · Just for you">
+    <p class="door-dialog__icon" aria-hidden="true">📝</p>
+    <p>German children write a <em>Wunschzettel</em>, a wish list, for the <em>Christkind</em>. Write a grown-up one
+for 2027: the role you want, the city you want to live in, the skill you want to master.</p>
+
+<p>Wishes that are written down have a strange habit of coming true.</p>
+    <div class="door-dialog__try">
+      <h3>Try today</h3>
+      <p>Three wishes, one sentence each. Keep the note where you will see it in January.</p>
+    </div>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">der Wunschzettel</p>
+      <p class="door-dialog__word-en">the wish list</p>
+    </div>
+  </template>
+
+  <template id="door-24" data-title="Frohe Weihnachten, Maureen!" data-title-lang="de" data-kicker="Door 24 · Advent in Germany">
+    <p class="door-dialog__icon" aria-hidden="true">🎄</p>
+    <p>Today is <em>Heiligabend</em>, and in Germany Christmas begins tonight: families gather, the tree is lit
+and the presents are opened — the <em>Bescherung</em>. In many families the <em>Christkind</em> brings them, in
+others the <em>Weihnachtsmann</em>.</p>
+
+<p>Thank you for opening all 24 doors. Next year, one of them leads to Germany.</p>
+
+<p><em lang="de">Frohe Weihnachten</em> and <em lang="sw">Krismasi Njema</em> — and a wonderful 2027!</p>
+
+<p>— Steffen</p>
+    <div class="door-dialog__word">
+      <h3 lang="de">Wort des Tages</h3>
+      <p class="door-dialog__word-de" lang="de">die Bescherung</p>
+      <p class="door-dialog__word-en">the giving of presents on Christmas Eve</p>
+    </div>
+  </template>
+</body>
+</html>
